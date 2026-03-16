@@ -1,0 +1,24 @@
+.app {
+  display: flex;
+  gap: 40px;
+  padding: 20px;
+}
+
+.forms {
+  width: 40%;
+}
+
+.cv-preview {
+  width: 60%;
+  border: 1px solid #ccc;
+  padding: 20px;
+}
+
+.form-section {
+  margin-bottom: 20px;
+}
+
+input {
+  display: block;
+  margin-bottom: 10px;
+}
